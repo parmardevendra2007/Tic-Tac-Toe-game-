@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #90e0ef;
+    text-align: center;
+}
+.container{
+    height: 70vh;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin; 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+ 
+}  
+
+.btn{
+    width: 18vmin;
+    height: 18vmin;
+    border-radius: 1rem;
+    font-size: 8vmin;
+    background-color:#ff70a6;
+    border: none;
+
+}
+
+.reset{
+    background-color: rgb(141, 141, 141);
+    color: #ffffff;
+    height: 5vmin;
+    width: 12vmin;
+        border-radius: 0.3rem;
+
+}
+.winnerContainer{
+    height: 100vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.hide{
+        display: none;
+
+}
+
+.winnermsg{
+    font-size: 6vmin;
+    color: #e85d04;
+}
+
+
+
+.reset2{
+      background-color: rgb(141, 141, 141);
+    color: white;
+    height: 5vmin;
+    width: 12vmin;
+        border-radius: 0.3rem;
+    
+}
+
